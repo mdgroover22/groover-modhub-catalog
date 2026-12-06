@@ -1,0 +1,7 @@
+# Carga Invisivel Automatica - Changelog
+
+## v0.1.0 - 2026-12-06
+
+### Arquivos alterados
+- Arquivo principal 0.1.0
+
