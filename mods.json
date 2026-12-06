@@ -404,7 +404,7 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/pack_de_pneu_pretinho-base-v1.2.0/Pneu_Pretinho_By-mDGroov3r.scs",
-          "sha256": "49a1aedd554afefee8ef9dc5d29d5a89086048a7d12103750b7666d64a019b4c",
+          "sha256": "601df4bf8dea3a6b16797938412ba71ebbe01e3b7d54a45911e5ff384de8f393",
           "size_bytes": 50413892,
           "release_tag": "pack_de_pneu_pretinho-base-v1.2.0"
         }
