@@ -371,8 +371,8 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/pack_de_complemetos-base-v0.1.0/Complementos_MdGroover.scs",
-          "sha256": "ffcbac79fdbf3952972b8d75f7f9557af0a2319f2a78f882a07f19e6988b4227",
-          "size_bytes": 128144997,
+          "sha256": "7011edeba3885ef9fa3eaf8f1809098b0c82ae0fd517724e36840f784d06c9f9",
+          "size_bytes": 147131983,
           "release_tag": "pack_de_complemetos-base-v0.1.0"
         }
       ],
