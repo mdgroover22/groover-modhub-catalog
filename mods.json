@@ -227,8 +227,8 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/mercedes_lps_1632-base-v0.1.0/mercendes_1632_md3d.scs",
-          "sha256": "4793858b458903e5b9a246fad9fc8390da69e69515ebe14a7e5981b16bd2b26d",
-          "size_bytes": 546988733,
+          "sha256": "84b835f58f3d9a392a4bd32aa16b27ba7c33c345ae09f46469d0f08cbb3e218a",
+          "size_bytes": 468315552,
           "release_tag": "mercedes_lps_1632-base-v0.1.0"
         }
       ],
