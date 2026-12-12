@@ -6,6 +6,12 @@
 - Caminhão 0.1.3
 
 
+## v0.1.1 - 2026-12-12
+
+### Arquivos alterados
+- Caminhão 0.1.3
+
+
 ## v0.1.1 - 2026-12-06
 
 ### Arquivos alterados
