@@ -1,6 +1,6 @@
 {
   "catalog_version": "1.0",
-  "last_update": "2026-12-06",
+  "last_update": "2026-12-12",
   "name": "Groover Mod Hub Catalog",
   "description": "Catálogo público de mods usado pelo Groover Mod Hub.",
   "mods": [
@@ -144,8 +144,8 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/daf_xd-base-v0.1.3/DAF_XD.scs",
-          "sha256": "82376c9008bef8452fd15ef365cfdc66e18b80df00966a02d13556f028fd113d",
-          "size_bytes": 114094918,
+          "sha256": "9d01c3cda869778bdf23a1ef47b8ab288cdcd88fce809345821c1505e8268089",
+          "size_bytes": 125943694,
           "release_tag": "daf_xd-base-v0.1.3"
         },
         {
@@ -154,7 +154,7 @@
           "type": "sound",
           "version": "0.1.0",
           "file_name": "DAF_XD_Ativador_Ronco.scs",
-          "install_by_default": false,
+          "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/daf_xd-ronco-v0.1.0/DAF_XD_Ativador_Ronco.scs",
           "sha256": "53c57b81f804cf8dca9ddd0fbf171c432879ce2ab6f82a663ebfa54a01bf8412",
