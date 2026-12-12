@@ -63,14 +63,12 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/carga_invisivel_automatica-base-v0.1.0/Carga_Rigida_Automatica_MdGroover.scs",
-          "sha256": "4392871c747f03501bcb3a4fbb5632e1a781a100082242e3154f525fd3d6aefb",
-          "size_bytes": 16079518,
+          "sha256": "01f0ddc4699026f02e97b4ab672915d72c7bca1f0473f64d2349bd7d8da774e6",
+          "size_bytes": 15190430,
           "release_tag": "carga_invisivel_automatica-base-v0.1.0"
         }
       ],
-      "gallery": [
-        "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/carga_invisivel_automatica/m.jpg"
-      ],
+      "gallery": [],
       "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/carga_invisivel_automatica/m.jpg",
       "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/carga_invisivel_automatica.md"
     },
