@@ -142,8 +142,8 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/daf_xd-base-v0.1.3/DAF_XD.scs",
-          "sha256": "9d01c3cda869778bdf23a1ef47b8ab288cdcd88fce809345821c1505e8268089",
-          "size_bytes": 125943694,
+          "sha256": "bb3742408f9db440886bcb5666d053e938f43b3638bc9f5eeeea907e3868d754",
+          "size_bytes": 125940502,
           "release_tag": "daf_xd-base-v0.1.3"
         },
         {
