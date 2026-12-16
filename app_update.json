@@ -1,11 +1,12 @@
 {
   "app_name": "Groover Mod Hub",
-  "latest_version": "0.1.0",
-  "channel": "test",
-  "download_url": "",
-  "required": false,
-  "published_at": "2026-06-10",
+  "latest_version": "0.1.7",
+  "channel": "stable",
+  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.7/groover-hub-0.1.7-update.zip",
+  "sha256": "230df82b293b4b6dcc4b4ffd91c52a8343ae321c89e8ce1422db2e08cc971d13",
   "changelog": [
-    "Versão inicial de testes com arquivos soltos."
+    "Atualização online do Hub: baixe, instale e reinicie pelo próprio programa.",
+    "Painel \"O que mudou\" na primeira abertura da nova versão.",
+    "Os mods instalados e as configurações continuam disponíveis após a atualização."
   ]
 }
