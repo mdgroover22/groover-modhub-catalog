@@ -1,0 +1,71 @@
+{
+  "catalog_version": "1.0",
+  "last_update": "2026-12-16",
+  "mods": [
+    {
+      "id": "plugin-plugin_auxiliar_de_luz",
+      "kind": "plugin",
+      "name": "Auxiliar de Luz",
+      "author": "mDGroover",
+      "version": "1.0.0",
+      "game": "ets2",
+      "category": "Complementos",
+      "description_short": "Controle os faróis auxiliares do teto e da dianteira, juntos ou separados, pelo painel do ETS2, teclado, volante ou Button Box.",
+      "description": "## MdGroover Auxiliar de Iluminação\n\nControle os faróis auxiliares instalados no caminhão pelo painel dentro do ETS2. Configure o teto e os dianteiros separadamente ou use a aba **Teto + dianteiros** para acionar os dois com o mesmo botão.\n\n- Configure até duas entradas por função. Você pode combinar teclado, volante e Button Box.\n- Escolha entre **Alternar**, **Chave ON/OFF** e comandos separados para ligar, desligar e inverter o estado.\n- Use o **Lampejo inverso** nas abas individuais para inverter temporariamente as luzes enquanto segura o botão.\n\n### Como abrir\n\nPressione **Ctrl+F4** para abrir o painel. O atalho pode ser alterado na própria interface.\n\nPara abrir pelo menu **F4 → Ajustar veículo**, ative o complemento opcional **MdGroover Luz de teto - Ajustar veículo** no Gerenciador de Mods. Ele adiciona o botão **Luz de teto**.\n\n### Compatibilidade\n\nETS2 **1.62.x**, Windows x64, DirectX 11 e modo solo.",
+      "game_versions": {
+        "min": "1.62",
+        "max": "1.62"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "id": "base",
+          "name": "Mod F4",
+          "type": "optional",
+          "install_target": "game_mod",
+          "version": "1.0.0",
+          "file_name": "mdgroover_roof_adjuster.scs",
+          "install_by_default": false,
+          "requires_dlc": [],
+          "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/plugin-plugin_auxiliar_de_luz-base-v1.0.0/mdgroover_roof_adjuster.scs",
+          "sha256": "3b7b9f679eb9d3182f8b9d05094e85f24da1c8818d0a2acbcf5a1edd802457fe",
+          "size_bytes": 2385,
+          "release_tag": "plugin-plugin_auxiliar_de_luz-base-v1.0.0"
+        },
+        {
+          "id": "arquivo_2",
+          "name": "Plugin",
+          "type": "required",
+          "install_target": "ets2_plugin",
+          "version": "1.0.0",
+          "file_name": "MdGrooverRoofLights.dll",
+          "install_by_default": true,
+          "requires_dlc": [],
+          "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/plugin-plugin_auxiliar_de_luz-arquivo_2-v1.0.0/MdGrooverRoofLights.dll",
+          "sha256": "f7f5702eb93ef50c3eea023f5b7368b39da1d438ad7d6004f38430c1df9c0230",
+          "size_bytes": 482816,
+          "release_tag": "plugin-plugin_auxiliar_de_luz-arquivo_2-v1.0.0"
+        },
+        {
+          "id": "arquivo_3",
+          "name": "Arquivo de Configuração",
+          "type": "required",
+          "install_target": "ets2_config",
+          "version": "1.0.0",
+          "file_name": "MdGrooverRoofLights.ini",
+          "install_by_default": true,
+          "requires_dlc": [],
+          "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/plugin-plugin_auxiliar_de_luz-arquivo_3-v1.0.0/MdGrooverRoofLights.ini",
+          "sha256": "7032d394c32eeb652d8200136de0f86222883fea9929b16ee396bbbaa09d79b2",
+          "size_bytes": 333,
+          "release_tag": "plugin-plugin_auxiliar_de_luz-arquivo_3-v1.0.0"
+        }
+      ],
+      "gallery": [
+        "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/plugin-plugin_auxiliar_de_luz/exec-ad981ef3-a782-4a7d-b7b7-de6a32dccea1.png"
+      ],
+      "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/plugin-plugin_auxiliar_de_luz/exec-ad981ef3-a782-4a7d-b7b7-de6a32dccea1.png",
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/plugin-plugin_auxiliar_de_luz.md"
+    }
+  ]
+}
