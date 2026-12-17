@@ -1,12 +1,16 @@
 {
   "app_name": "Groover Mod Hub",
-  "latest_version": "0.1.7",
+  "latest_version": "0.1.8",
   "channel": "stable",
-  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.7/groover-hub-0.1.7-update.zip",
-  "sha256": "230df82b293b4b6dcc4b4ffd91c52a8343ae321c89e8ce1422db2e08cc971d13",
+  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.8/groover-hub-0.1.8-update.zip",
+  "sha256": "feb58e71386c42cd28a889c3fbf59641f85ea12740262a4e30421193e3edb7a1",
   "changelog": [
-    "Atualização online do Hub: baixe, instale e reinicie pelo próprio programa.",
-    "Painel \"O que mudou\" na primeira abertura da nova versão.",
-    "Os mods instalados e as configurações continuam disponíveis após a atualização."
+    "Novo inicializador Groover Mod Hub.exe com ícone próprio. Depois da instalação, abra o Hub pelo atalho da Área de Trabalho, sem janela de CMD.",
+    "Quem atualiza pelo próprio Hub também recebe o executável e o atalho na primeira abertura.",
+    "O botão O que mudou, em Configurações, reabre as novidades da versão instalada.",
+    "Nova aba Plugins para o Euro Truck Simulator 2.",
+    "O Hub encontra a pasta do jogo pelo Steam ou aceita a pasta escolhida por você.",
+    "DLLs e arquivos INI vão para a pasta de plugins do jogo. Os complementos .scs vão para a pasta de mods do perfil.",
+    "As configurações INI que já existem são preservadas."
   ]
 }
