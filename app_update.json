@@ -1,12 +1,11 @@
 {
   "app_name": "Groover Mod Hub",
-  "latest_version": "0.1.10",
+  "latest_version": "0.1.11",
   "channel": "stable",
-  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.10/groover-hub-0.1.10-update.zip",
-  "sha256": "6d70c7ee257fbac9cbed94dbe6d5025e93ca91f17ae1aae16b4027d8410da103",
+  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.11/groover-hub-0.1.11-update.zip",
+  "sha256": "17a3188760dbf39390ea3299a6ae44eb33fae1d4dfc323705bda59903545a142",
   "changelog": [
-    "A aba Perfis compartilhados lista as seleções de mods publicadas no GitHub.",
-    "Confira a prioridade, baixe mods disponíveis pelo Hub e veja quais dependem do Steam Workshop ou de instalação externa.",
-    "Aplique a ordem a um perfil local do ETS2 em formato de texto, com backup antes da alteração."
+    "Escolha a pasta de perfis do ETS2 separadamente da pasta de mods.",
+    "A confirmação mostra o arquivo de destino e o Hub confere a ordem gravada no perfil."
   ]
 }
