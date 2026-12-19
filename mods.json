@@ -361,7 +361,11 @@
           "version": "1.6.0",
           "file_name": "1_Carga Seca-Graneleiro Manos_TONHO.scs",
           "install_by_default": true,
-          "requires_dlc": []
+          "requires_dlc": [],
+          "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/pack_carga_seca_graneleiro_manos-base-v1.6.0/1_Carga.Seca-Graneleiro.Manos_TONHO.scs",
+          "sha256": "a031ea907efa614f6acde11a38d22e2ad3e69cd9dfec0168a69fff315ef835e3",
+          "size_bytes": 702988039,
+          "release_tag": "pack_carga_seca_graneleiro_manos-base-v1.6.0"
         },
         {
           "id": "mf",
@@ -371,10 +375,15 @@
           "version": "1.6.0",
           "file_name": "2_Carga Seca-Graneleiro Manos_MERCADO_DE_FRETES.scs",
           "install_by_default": true,
-          "requires_dlc": []
+          "requires_dlc": [],
+          "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/pack_carga_seca_graneleiro_manos-mf-v1.6.0/2_Carga.Seca-Graneleiro.Manos_MERCADO_DE_FRETES.scs",
+          "sha256": "80720225dbd498d278627cf4489ab81cb65147b380ef9db09e4ad3d09fdedf44",
+          "size_bytes": 269979291,
+          "release_tag": "pack_carga_seca_graneleiro_manos-mf-v1.6.0"
         }
       ],
-      "gallery": []
+      "gallery": [],
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_carga_seca_graneleiro_manos.md"
     },
     {
       "id": "pack_cacambas_superlev_aluminio_manos",
