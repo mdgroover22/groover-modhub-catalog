@@ -1,10 +1,10 @@
 {
   "app_name": "Groover Mod Hub",
-  "latest_version": "0.1.13",
+  "latest_version": "0.1.14",
   "channel": "stable",
-  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.13/groover-hub-0.1.13-update.zip",
-  "sha256": "acea4ce137d85c746afd69a82e449a3cb3e316516557f4916407737e7b6a0778",
+  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.14/groover-hub-0.1.14-update.zip",
+  "sha256": "5c90bd60ef94bbcf3ea720121530c23d5e04e2ec2846816c4cb1fa4e384d5427",
   "changelog": [
-    "Aplicar ordem ao perfil usa a mesma caixa de confirmação das ações de mods."
+    "Perfis compartilhados inclui um diagnóstico com os passos do teste e um log copiável da confirmação e da gravação."
   ]
 }
