@@ -1,6 +1,6 @@
 {
   "catalog_version": "1.0",
-  "last_update": "2026-12-18",
+  "last_update": "2026-12-19",
   "name": "Groover Mod Hub Catalog",
   "description": "Catálogo público de mods usado pelo Groover Mod Hub.",
   "mods": [
@@ -45,7 +45,7 @@
       "author": "mDGroover",
       "version": "0.1.0",
       "game": "ets2",
-      "category": "Complementos",
+      "category": "complementos",
       "description_short": "",
       "description": "",
       "game_versions": {
@@ -63,14 +63,17 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/carga_invisivel_automatica-base-v0.1.0/Carga_Rigida_Automatica_MdGroover.scs",
-          "sha256": "01f0ddc4699026f02e97b4ab672915d72c7bca1f0473f64d2349bd7d8da774e6",
-          "size_bytes": 15190430,
-          "release_tag": "carga_invisivel_automatica-base-v0.1.0"
+          "sha256": "a6d964098efecf4dfeb5a692ad2f36c71aee9b45828f2e732aa17ae49fc10fd6",
+          "size_bytes": 24767089,
+          "release_tag": "carga_invisivel_automatica-base-v0.1.0",
+          "install_target": "game_mod"
         }
       ],
       "gallery": [],
       "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/carga_invisivel_automatica/m.jpg",
-      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/carga_invisivel_automatica.md"
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/carga_invisivel_automatica.md",
+      "kind": "mod",
+      "catalog_section": "main"
     },
     {
       "id": "complementos_roncos",
