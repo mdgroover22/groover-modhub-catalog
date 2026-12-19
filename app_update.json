@@ -1,10 +1,12 @@
 {
   "app_name": "Groover Mod Hub",
-  "latest_version": "0.1.14",
+  "latest_version": "0.1.15",
   "channel": "stable",
-  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.14/groover-hub-0.1.14-update.zip",
-  "sha256": "5c90bd60ef94bbcf3ea720121530c23d5e04e2ec2846816c4cb1fa4e384d5427",
+  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.15/groover-hub-0.1.15-update.zip",
+  "sha256": "1b083cd1800efbcfaeccbcb0b5fd7479dfed7dbe8db468f9584cccb58d69c004",
   "changelog": [
-    "Perfis compartilhados inclui um diagnóstico com os passos do teste e um log copiável da confirmação e da gravação."
+    "A confirmação de aplicar a ordem aparece dentro da aba Perfis compartilhados.",
+    "O botão Aplicar ordem verifica os mods e informa por que a aplicação está bloqueada.",
+    "Opcionais ausentes são pulados, inclusive os da Oficina. A ordem dos mods disponíveis é preservada."
   ]
 }
