@@ -316,7 +316,7 @@
       "author": "Tonho Custom Design",
       "version": "1.6.0",
       "game": "ets2",
-      "category": "Reboque",
+      "category": "trailer",
       "description_short": "",
       "description": "",
       "game_versions": {
@@ -354,8 +354,11 @@
           "release_tag": "pack_carga_seca_graneleiro_manos-mf-v1.6.0"
         }
       ],
-      "gallery": [],
-      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_carga_seca_graneleiro_manos.md"
+      "gallery": [
+        "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/pack_carga_seca_graneleiro_manos/images.jpg"
+      ],
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_carga_seca_graneleiro_manos.md",
+      "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/pack_carga_seca_graneleiro_manos/images.jpg"
     },
     {
       "id": "pack_cacambas_superlev_aluminio_manos",
