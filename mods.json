@@ -476,7 +476,8 @@
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/pack_tanques_biasi_e_liess-base-v1.6.0/1_Tanque_Aco_Inox_BIASI_TONHO.scs",
           "sha256": "fe8b8026603510064e4008d6e761dc3d4c6e3a3d495e1833b7b2e5147ce39bee",
           "size_bytes": 230937072,
-          "release_tag": "pack_tanques_biasi_e_liess-base-v1.6.0"
+          "release_tag": "pack_tanques_biasi_e_liess-base-v1.6.0",
+          "install_target": "game_mod"
         },
         {
           "id": "mf",
@@ -489,14 +490,17 @@
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/pack_tanques_biasi_e_liess-mf-v1.6.0/2_Tanque_Aco_Inox_BIASI_MERCADO_DE_FRETES.scs",
           "sha256": "d0c17e18fab7b04232f888e2bdfc5db1ea8967045ca05183313365381fc622f3",
           "size_bytes": 63527904,
-          "release_tag": "pack_tanques_biasi_e_liess-mf-v1.6.0"
+          "release_tag": "pack_tanques_biasi_e_liess-mf-v1.6.0",
+          "install_target": "game_mod"
         }
       ],
       "gallery": [
         "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/pack_tanques_biasi_e_liess/ets2_20230508_100345_00.jpg"
       ],
       "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/pack_tanques_biasi_e_liess/ets2_20230508_100345_00.jpg",
-      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_tanques_biasi_e_liess.md"
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_tanques_biasi_e_liess.md",
+      "kind": "mod",
+      "catalog_section": "third_party"
     },
     {
       "id": "rota_factor_map_1_57",
