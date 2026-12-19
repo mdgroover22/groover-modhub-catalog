@@ -337,6 +337,46 @@
       "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_carga_seca_graneleiro_manos_r_15_00.md"
     },
     {
+      "id": "pack_carga_seca_graneleiro_manos",
+      "kind": "mod",
+      "catalog_section": "third_party",
+      "name": "Pack Carga Seca/Graneleiro Manos",
+      "author": "Tonho Custom Design",
+      "version": "1.6.0",
+      "game": "ets2",
+      "category": "Reboque",
+      "description_short": "",
+      "description": "",
+      "game_versions": {
+        "min": "",
+        "max": ""
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "id": "base",
+          "name": "Arquivo principal",
+          "type": "required",
+          "install_target": "game_mod",
+          "version": "1.6.0",
+          "file_name": "1_Carga Seca-Graneleiro Manos_TONHO.scs",
+          "install_by_default": true,
+          "requires_dlc": []
+        },
+        {
+          "id": "mf",
+          "name": "Mercado de Frete",
+          "type": "required",
+          "install_target": "game_mod",
+          "version": "1.6.0",
+          "file_name": "2_Carga Seca-Graneleiro Manos_MERCADO_DE_FRETES.scs",
+          "install_by_default": true,
+          "requires_dlc": []
+        }
+      ],
+      "gallery": []
+    },
+    {
       "id": "pack_cacambas_superlev_aluminio_manos",
       "name": "Pack Caçambas SuperLev+ Alumínio Manos",
       "author": "Tonho Custom Design",
