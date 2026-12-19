@@ -1,11 +1,10 @@
 {
   "app_name": "Groover Mod Hub",
-  "latest_version": "0.1.12",
+  "latest_version": "0.1.13",
   "channel": "stable",
-  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.12/groover-hub-0.1.12-update.zip",
-  "sha256": "c43dfb2237d897aa8fb2c90cb9cdb78de739d927c2339ce12f289d95283dc43e",
+  "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/hub-v0.1.13/groover-hub-0.1.13-update.zip",
+  "sha256": "acea4ce137d85c746afd69a82e449a3cb3e316516557f4916407737e7b6a0778",
   "changelog": [
-    "A pasta de perfis do ETS2 também pode ser escolhida em Configurações.",
-    "O resultado de aplicar a ordem fica junto do botão, com o caminho do perfil e do backup."
+    "Aplicar ordem ao perfil usa a mesma caixa de confirmação das ações de mods."
   ]
 }
