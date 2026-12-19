@@ -472,14 +472,17 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/pack_de_pneu_pretinho-base-v1.2.0/Pneu_Pretinho_By-mDGroov3r.scs",
-          "sha256": "601df4bf8dea3a6b16797938412ba71ebbe01e3b7d54a45911e5ff384de8f393",
-          "size_bytes": 50413892,
-          "release_tag": "pack_de_pneu_pretinho-base-v1.2.0"
+          "sha256": "604eeca1c229858a31f5f4558509d6b088933c51297917c40bd113a6ddc074e7",
+          "size_bytes": 50414393,
+          "release_tag": "pack_de_pneu_pretinho-base-v1.2.0",
+          "install_target": "game_mod"
         }
       ],
       "gallery": [],
       "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/pack_de_pneu_pretinho/m.jpg",
-      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_de_pneu_pretinho.md"
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_de_pneu_pretinho.md",
+      "kind": "mod",
+      "catalog_section": "main"
     },
     {
       "id": "pack_tanques_biasi_e_liess",
