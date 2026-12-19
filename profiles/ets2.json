@@ -7,115 +7,143 @@
         {
           "package": "mdgroover_roof_adjuster",
           "name": "MdGroover Luz de teto - Ajustar veículo",
-          "version": "1.0"
+          "version": "1.0",
+          "optional": false
         },
         {
           "package": "Mapa_BR_Brasil_6.23_ETS2_1.62.3.3",
           "name": "Mapa BR Brasil 6.23",
-          "version": "6.23"
+          "version": "6.23",
+          "optional": false
         },
         {
           "package": "Base1_BR_Brasil_6.23_ETS2_1.62.3.3",
           "name": "Base 1 BR Brasil 6.23",
-          "version": "6.23"
+          "version": "6.23",
+          "optional": false
         },
         {
           "package": "Base2_BR_Brasil_6.23_ETS2_1.62.3.3",
           "name": "Base 2 BR Brasil 6.23",
-          "version": "6.23"
+          "version": "6.23",
+          "optional": false
         },
         {
           "package": "Base3_BR_Brasil_6.23_ETS2_1.62.3.3",
           "name": "Base 3 BR Brasil 6.23",
-          "version": "6.23"
+          "version": "6.23",
+          "optional": false
         },
         {
           "package": "Base4_BR_Brasil_6.23_ETS2_1.62.3.3",
           "name": "Base 4 BR Brasil 6.23",
-          "version": "6.23"
+          "version": "6.23",
+          "optional": false
         },
         {
           "package": "Base5_BR_Brasil_6.23_ETS2_1.62.3.3",
           "name": "Base 5 BR Brasil 6.23",
-          "version": "6.23"
+          "version": "6.23",
+          "optional": false
         },
         {
           "package": "acessorios_dlc_mDGroov3r",
           "name": "Acessorios DLCs mDGroover",
-          "version": "v1.0"
+          "version": "v1.0",
+          "optional": false
         },
         {
           "package": "Complementos_MdGroover",
           "name": "Pack de Complementos Mods MdGroover",
-          "version": "0.1"
+          "version": "0.1",
+          "optional": false
         },
         {
           "package": "Roncos_Caminhoes_mDGroov3r",
           "name": "Roncos_Caminhoes_mDGroov3r",
-          "version": "v1.0"
+          "version": "v1.0",
+          "optional": false
         },
         {
           "package": "Carga_Rigida_Automatica_MdGroover",
           "name": "Carga Rigida Automática",
-          "version": "0.1"
+          "version": "0.1",
+          "optional": false
         },
         {
           "package": "mercedes_actros_2009_md3d",
           "name": "Mercedes 2009 Edit (Teste/Beta)",
-          "version": "v1.0"
+          "version": "v1.0",
+          "optional": false
         },
         {
           "package": "mercedes_actros_2009_md3d_ativador_ronco",
           "name": "Mercedes 2009 Edit - +Roncos",
-          "version": "v1.0"
+          "version": "v1.0",
+          "optional": false
         },
         {
           "package": "DAF_XD_Ativador_Ronco",
           "name": "Ativador_Ronco_DAF_XD_mDGroov3r",
-          "version": "v1.0.0"
+          "version": "v1.0.0",
+          "optional": false
         },
         {
           "package": "DAF_XD_mDGroov3r",
           "name": "Daf XD Edit Br(Teste/Beta)",
-          "version": "v1.0"
+          "version": "v1.0",
+          "optional": false
         },
         {
           "package": "mercendes_1632_md3d",
           "name": "Mercedes LPS 1632 ETS2",
-          "version": "1.0"
+          "version": "1.0",
+          "optional": false
         },
         {
           "package": "Pneu_Pretinho_By-mDGroov3r",
           "name": "Pack de Pneus Pretinho",
-          "version": "v1.0"
+          "version": "v1.0",
+          "optional": false
         },
         {
           "package": "mod_workshop_package.00000000AC241CE0",
           "name": "No Camera Photo Mode",
-          "version": "1.1"
+          "version": "1.1",
+          "optional": false
         },
         {
           "package": "mod_workshop_package.000000009BDEB350",
           "name": "Photo Camera no limit",
-          "version": ""
+          "version": "",
+          "optional": false
         },
         {
           "package": "Mod_Cam_By_Groover",
           "name": "Camera",
-          "version": "0.1"
+          "version": "0.1",
+          "optional": false
         },
         {
           "package": "2_Carga Seca-Graneleiro Manos_MERCADO_DE_FRETES",
           "name": "Carga Seca no Mercado de Fretes v3.0",
-          "version": "3.0"
+          "version": "3.0",
+          "optional": false
         },
         {
           "package": "1_Carga Seca-Graneleiro Manos_TONHO",
           "name": "Pack Carga Seca Manos v3.0",
-          "version": "3.0"
+          "version": "3.0",
+          "optional": false
+        },
+        {
+          "package": "4_COMPANY_BR_BRASIL",
+          "name": "4_COMPANY_BR_BRASIL",
+          "version": "1.0",
+          "optional": false
         }
       ],
-      "published_at": "2026-12-19T14:46:11.422481+00:00"
+      "published_at": "2026-12-19T17:08:34.462559+00:00"
     }
   ]
 }
