@@ -262,7 +262,8 @@
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/pack_bau_refrigerado_e_seco_videira_manos-base-v1.6.0/1_Bau.Refrigerado.e.Seco.Videira-Manos_TONHO.scs",
           "sha256": "68a741e0e9bf48c01134a0d8a4f639845005f6340b532d59ef70d170d8c08e68",
           "size_bytes": 719262064,
-          "release_tag": "pack_bau_refrigerado_e_seco_videira_manos-base-v1.6.0"
+          "release_tag": "pack_bau_refrigerado_e_seco_videira_manos-base-v1.6.0",
+          "install_target": "game_mod"
         },
         {
           "id": "mf",
@@ -275,14 +276,17 @@
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/pack_bau_refrigerado_e_seco_videira_manos-mf-v1.6.0/2_Bau.Refrigerado.e.Seco.Videira-Manos_MERCADO_DE_FRETES.scs",
           "sha256": "ba7b5f1485a6c5a924bd68fce654045c2e2d927b4253720e9cac53ed3bfc39ef",
           "size_bytes": 245552992,
-          "release_tag": "pack_bau_refrigerado_e_seco_videira_manos-mf-v1.6.0"
+          "release_tag": "pack_bau_refrigerado_e_seco_videira_manos-mf-v1.6.0",
+          "install_target": "game_mod"
         }
       ],
       "gallery": [
         "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/pack_bau_refrigerado_e_seco_videira_manos/bau7-1.png"
       ],
       "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/pack_bau_refrigerado_e_seco_videira_manos/bau7-1.png",
-      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_bau_refrigerado_e_seco_videira_manos.md"
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_bau_refrigerado_e_seco_videira_manos.md",
+      "kind": "mod",
+      "catalog_section": "third_party"
     },
     {
       "id": "pack_carga_seca_graneleiro_manos_r_15_00",
