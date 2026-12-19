@@ -197,6 +197,58 @@
       "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/def_cargo_tonho_obrigatorio.md"
     },
     {
+      "id": "mercedes_actros_2009_edit",
+      "kind": "mod",
+      "catalog_section": "main",
+      "name": "Mercedes Actros 2009 Edit",
+      "author": "mDGroover",
+      "version": "0.1.0",
+      "game": "ets2",
+      "category": "truck",
+      "description_short": "",
+      "description": "",
+      "game_versions": {
+        "min": "",
+        "max": ""
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "id": "base_truck",
+          "name": "Arquivo principal",
+          "type": "required",
+          "install_target": "game_mod",
+          "version": "0.1.0",
+          "file_name": "mercedes_actros_2009_md3d.scs",
+          "install_by_default": true,
+          "requires_dlc": [],
+          "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/mercedes_actros_2009_edit-base_truck-v0.1.0/mercedes_actros_2009_md3d.scs",
+          "sha256": "a2412baba3dba500946cec95d92cb8e7cf0efdce8dd535353396aebbae0a7231",
+          "size_bytes": 47621632,
+          "release_tag": "mercedes_actros_2009_edit-base_truck-v0.1.0"
+        },
+        {
+          "id": "roncos",
+          "name": "Roncos",
+          "type": "required",
+          "install_target": "game_mod",
+          "version": "0.1.0",
+          "file_name": "mercedes_actros_2009_md3d_ativador_ronco.scs",
+          "install_by_default": true,
+          "requires_dlc": [],
+          "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/mercedes_actros_2009_edit-roncos-v0.1.0/mercedes_actros_2009_md3d_ativador_ronco.scs",
+          "sha256": "439c1d52f0002677c4142d3119bfb808996dc319f4acf04f5ef8bc6a3025bfe2",
+          "size_bytes": 52318,
+          "release_tag": "mercedes_actros_2009_edit-roncos-v0.1.0"
+        }
+      ],
+      "gallery": [
+        "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/mercedes_actros_2009_edit/Banner Mercedes Actros 2009 Classic.png"
+      ],
+      "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/mercedes_actros_2009_edit/Banner Mercedes Actros 2009 Classic.png",
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/mercedes_actros_2009_edit.md"
+    },
+    {
       "id": "mercedes_lps_1632",
       "name": "Mercedes LPS 1632",
       "author": "mDGroover",
