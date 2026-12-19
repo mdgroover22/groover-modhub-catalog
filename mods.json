@@ -76,6 +76,41 @@
       "catalog_section": "main"
     },
     {
+      "id": "company_br_brasil",
+      "kind": "mod",
+      "catalog_section": "third_party",
+      "name": "COMPANY BR BRASIL Tonho",
+      "author": "mDGroover",
+      "version": "1.0.0",
+      "game": "ets2",
+      "category": "complementos",
+      "description_short": "",
+      "description": "",
+      "game_versions": {
+        "min": "",
+        "max": ""
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "id": "base",
+          "name": "Arquivo principal",
+          "type": "required",
+          "install_target": "game_mod",
+          "version": "1.0.0",
+          "file_name": "4_COMPANY_BR_BRASIL.scs",
+          "install_by_default": true,
+          "requires_dlc": [],
+          "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/company_br_brasil-base-v1.0.0/4_COMPANY_BR_BRASIL.scs",
+          "sha256": "64dc053a0f8acb92aba52e917e358a1015a8506c8502544a4f014982ea0aacae",
+          "size_bytes": 9398832,
+          "release_tag": "company_br_brasil-base-v1.0.0"
+        }
+      ],
+      "gallery": [],
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/company_br_brasil.md"
+    },
+    {
       "id": "complementos_roncos",
       "name": "Complementos Roncos",
       "author": "mDGroover",
