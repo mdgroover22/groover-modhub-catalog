@@ -532,14 +532,17 @@
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/rota_factor_map_1_57-base-v1.23/ROTA_FACTOR_MAP_V.1.23_ETS2_1.57.scs",
           "sha256": "00f49840c88b2dac5de4ce04ebf9e854b6874ac99f28d71da8217febeb52201c",
           "size_bytes": 1119411797,
-          "release_tag": "rota_factor_map_1_57-base-v1.23"
+          "release_tag": "rota_factor_map_1_57-base-v1.23",
+          "install_target": "game_mod"
         }
       ],
       "gallery": [
         "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/rota_factor_map_1_57/mod_image.jpg"
       ],
       "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/rota_factor_map_1_57/mod_image.jpg",
-      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/rota_factor_map_1_57.md"
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/rota_factor_map_1_57.md",
+      "kind": "mod",
+      "catalog_section": "third_party"
     }
   ]
 }
