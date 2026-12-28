@@ -1,6 +1,6 @@
 {
   "catalog_version": "1.0",
-  "last_update": "2026-12-19",
+  "last_update": "2026-12-28",
   "name": "Groover Mod Hub Catalog",
   "description": "Catálogo público de mods usado pelo Groover Mod Hub.",
   "mods": [
@@ -201,6 +201,58 @@
       "gallery": [],
       "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/daf_xd/m.jpg",
       "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/daf_xd.md"
+    },
+    {
+      "id": "dlc_steering_ats_ets2",
+      "kind": "mod",
+      "catalog_section": "main",
+      "name": "DLC Steering ATS > ETS2",
+      "author": "mDGroover",
+      "version": "0.1.0",
+      "game": "ets2",
+      "category": "tuning_parts",
+      "description_short": "",
+      "description": "",
+      "game_versions": {
+        "min": "",
+        "max": ""
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "id": "base",
+          "name": "Arquivo principal",
+          "type": "required",
+          "install_target": "game_mod",
+          "version": "0.1.0",
+          "file_name": "ATS_steering_wheels_DLC_for_ETS2.scs",
+          "install_by_default": true,
+          "requires_dlc": [],
+          "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/dlc_steering_ats_ets2-base-v0.1.0/ATS_steering_wheels_DLC_for_ETS2.scs",
+          "sha256": "4ce59d0c3c6ef74f2758f3d5c68e4161eb10d412ce36370c6c20348afd8ca7a3",
+          "size_bytes": 10998345,
+          "release_tag": "dlc_steering_ats_ets2-base-v0.1.0"
+        },
+        {
+          "id": "compatibilidade",
+          "name": "Compatibilidade Meus Mods",
+          "type": "required",
+          "install_target": "game_mod",
+          "version": "0.1.0",
+          "file_name": "compatibilidade_dlc_steering.scs",
+          "install_by_default": true,
+          "requires_dlc": [],
+          "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/dlc_steering_ats_ets2-compatibilidade-v0.1.0/compatibilidade_dlc_steering.scs",
+          "sha256": "255877b0b03fe74e38840765d40d2b33edb78b757c2c26a8ad0a20774e2b0e98",
+          "size_bytes": 176805,
+          "release_tag": "dlc_steering_ats_ets2-compatibilidade-v0.1.0"
+        }
+      ],
+      "gallery": [
+        "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/dlc_steering_ats_ets2/mod_image.jpg"
+      ],
+      "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/dlc_steering_ats_ets2/mod_image.jpg",
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/dlc_steering_ats_ets2.md"
     },
     {
       "id": "mercedes_actros_2009_edit",
