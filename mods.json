@@ -1,6 +1,6 @@
 {
   "catalog_version": "1.0",
-  "last_update": "2026-12-28",
+  "last_update": "2026-12-29",
   "name": "Groover Mod Hub Catalog",
   "description": "Catálogo público de mods usado pelo Groover Mod Hub.",
   "mods": [
@@ -263,8 +263,8 @@
       "version": "0.1.0",
       "game": "ets2",
       "category": "truck",
-      "description_short": "",
-      "description": "",
+      "description_short": "Mercedes-Benz Actros 2009 Edit",
+      "description": "Versão 1.0.0\n\nO Actros clássico ganha novas possibilidades de configuração, do cavalo mecânico ao rígido de carroceria. A versão 1.0.0 reúne chassis normal e FB, conjuntos de tanques, acessórios de cabine e opções de acabamento para montar o caminhão do seu jeito.\n\n### O que chega nesta versão\n\n**12 configurações de chassis**\nCavalos mecânicos e rígidos 4x2, 6x2 e 6x4, todos com versões normal e FB. Os 6x2 contam com último eixo elevável. As taras foram revisadas e cada configuração recebeu seu próprio ícone.\n\n**Carrocerias e equipamento de trabalho**\nMadeira de 6 m para o rígido 4x2, madeira de 8 m para os rígidos 6x2 e 6x4 e baú seco para o 4x2. O conjunto inclui listras de pintura independente, para-lamas próprios, 16 caixas, estepes laterais, lameiro e opções de lanternas para carroceria e chassis.\n\n**Tanques e escapes**\nConjuntos redondos e quadrados dos dois lados, em cromado, aço escovado e preto. Cintas e acabamentos selecionáveis, incluindo pintura independente e a opção Pintura Truck, que acompanha a cor do caminhão.\n\n**Cabine e teto**\nCabines L baixa e L alta, com um acabamento de interior compartilhado entre elas. Para a cabine baixa, claraboia aberta ou fechada e três Interclimas, cada um com opção plástica e pintável. Antenas PX frontais cromadas ou pretas nos dois lados.\n\n**Acabamento e personalização**\nGrades, para-choques, saias, para-lamas, quebra-sóis, degraus, retrovisores, logos, emblemas, barras, giroflex, buzinas e suportes laterais de foguinho. O interior reúne objetos de painel, cama e banco, almofadas, placas e penduricalhos.\n\n**Motores e transmissões**\nNove motores de 320 a 598 cv e oito câmbios, incluindo PowerShift de 12 e 16 marchas e Allison 4500, com opções de retarder. O ativador opcional acrescenta os roncos Mercedes 1840 e CAT 3406E.\n\n### Correções confirmadas nos testes\n\n- Seleção manual dos para-lamas de madeira na oficina.\n- Acessórios pintáveis acompanhando a cor nas pinturas lisas.\n- Ajuste das manchas e faixas metálicas nas pinturas Prata Brilhante, Vermelho Bordô e Azul Gelo.\n- Separação das variantes plástica e pintável dos Interclimas.\n- Correção das referências e dos ícones de chassis.\n\n### Conteúdo da versão\n\n2 cabines · 1 acabamento de interior · 12 chassis · 9 motores · 8 câmbios · 126 defs de pintura · 471 defs de acessórios em 76 slots.\n\nAs quantidades incluem variações por acabamento, lado e compatibilidade.\n\n### Dependências\n\n- Complemento Groover para os modelos compartilhados de carrocerias e acessórios.\n- Pacote Roncos mDGroover para usar o ativador opcional de roncos.\n- Peças compartilhadas do jogo e de DLCs dependem do conteúdo correspondente.\n\n### Créditos\n\nEdição por **MD.Gr0ov3r**. Base por **SCS Software**.",
       "game_versions": {
         "min": "",
         "max": ""
@@ -281,8 +281,8 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/mercedes_actros_2009_edit-base_truck-v0.1.0/mercedes_actros_2009_md3d.scs",
-          "sha256": "a2412baba3dba500946cec95d92cb8e7cf0efdce8dd535353396aebbae0a7231",
-          "size_bytes": 47621632,
+          "sha256": "d075d64b513c26fe762d4e1ccaf8fac04f89274d3843da1352776307789869f5",
+          "size_bytes": 63289878,
           "release_tag": "mercedes_actros_2009_edit-base_truck-v0.1.0"
         },
         {
@@ -301,9 +301,9 @@
         }
       ],
       "gallery": [
-        "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/mercedes_actros_2009_edit/Banner Mercedes Actros 2009 Classic.png"
+        "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/mercedes_actros_2009_edit/miniatura Mod-1.png"
       ],
-      "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/mercedes_actros_2009_edit/Banner Mercedes Actros 2009 Classic.png",
+      "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/mercedes_actros_2009_edit/miniatura Mod-1.png",
       "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/mercedes_actros_2009_edit.md"
     },
     {
