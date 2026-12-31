@@ -1,5 +1,11 @@
 # Pack de Pneu Pretinho - Changelog
 
+## v1.1.0 - 2026-12-31
+
+### Arquivos alterados
+- Arquivo principal 1.2.0
+
+
 ## v1.1.0 - 2026-12-19
 
 ### Arquivos alterados
