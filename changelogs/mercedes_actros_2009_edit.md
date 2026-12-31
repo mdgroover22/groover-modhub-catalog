@@ -1,5 +1,11 @@
 # Mercedes Actros 2009 Edit - Changelog
 
+## v0.1.0 - 2026-12-31
+
+### Arquivos alterados
+- Arquivo principal 0.1.0
+
+
 ## v0.1.0 - 2026-12-29
 
 ### Geral
