@@ -1,6 +1,6 @@
 {
   "catalog_version": "1.0",
-  "last_update": "2026-12-29",
+  "last_update": "2026-12-31",
   "name": "Groover Mod Hub Catalog",
   "description": "Catálogo público de mods usado pelo Groover Mod Hub.",
   "mods": [
@@ -281,8 +281,8 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/mercedes_actros_2009_edit-base_truck-v0.1.0/mercedes_actros_2009_md3d.scs",
-          "sha256": "d075d64b513c26fe762d4e1ccaf8fac04f89274d3843da1352776307789869f5",
-          "size_bytes": 63289878,
+          "sha256": "95cd0982d4cda2f7c0527e9cf5d1681f77652ea3c9eee22e9c94afcddc4c35ee",
+          "size_bytes": 61779408,
           "release_tag": "mercedes_actros_2009_edit-base_truck-v0.1.0"
         },
         {
