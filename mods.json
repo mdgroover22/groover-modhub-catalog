@@ -513,7 +513,7 @@
       "author": "mDGroover",
       "version": "",
       "game": "ets2",
-      "category": "Complementos",
+      "category": "complementos",
       "description_short": "",
       "description": "",
       "game_versions": {
@@ -531,14 +531,19 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/pack_de_complemetos-base-v0.1.0/Complementos_MdGroover.scs",
-          "sha256": "1cf4f2bf6061684b9e8979cd5b7bbfb763c83c63772a61cb9f0ef09d2c51f116",
-          "size_bytes": 151062449,
-          "release_tag": "pack_de_complemetos-base-v0.1.0"
+          "sha256": "ba65dc12329abd45de4c382700f09feb9cad126ec096f51631cd4f7a2d738ebb",
+          "size_bytes": 173907108,
+          "release_tag": "pack_de_complemetos-base-v0.1.0",
+          "install_target": "game_mod"
         }
       ],
-      "gallery": [],
-      "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/pack_de_complemetos/img.jpg",
-      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_de_complemetos.md"
+      "gallery": [
+        "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/pack_de_complemetos/base.jpg"
+      ],
+      "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/pack_de_complemetos/base.jpg",
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/pack_de_complemetos.md",
+      "kind": "mod",
+      "catalog_section": "main"
     },
     {
       "id": "pack_de_pneu_pretinho",
