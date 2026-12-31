@@ -134,14 +134,19 @@
           "install_by_default": true,
           "requires_dlc": [],
           "download_url": "https://github.com/mdgroover22/groover-modhub-catalog/releases/download/complementos_roncos-base-v1.0.0/Roncos_Caminhoes_mDGroov3r.scs",
-          "sha256": "9bc046e1ee35902fd5198f96b713a03ce4296ee32ae9993fdcf4aa1346b5c9ad",
-          "size_bytes": 6400923,
-          "release_tag": "complementos_roncos-base-v1.0.0"
+          "sha256": "85527e761b64517c9b53e44f446193a45ae755fb2c1ff3a3e77aaa7028950850",
+          "size_bytes": 6404177,
+          "release_tag": "complementos_roncos-base-v1.0.0",
+          "install_target": "game_mod"
         }
       ],
-      "gallery": [],
-      "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/complementos_roncos/miniatura2.jpg",
-      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/complementos_roncos.md"
+      "gallery": [
+        "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/complementos_roncos/soundpack.jpg"
+      ],
+      "cover_image": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/images/complementos_roncos/soundpack.jpg",
+      "changelog_url": "https://raw.githubusercontent.com/mdgroover22/groover-modhub-catalog/main/changelogs/complementos_roncos.md",
+      "kind": "mod",
+      "catalog_section": "main"
     },
     {
       "id": "daf_xd",
